@@ -1,6 +1,6 @@
 [workspace]
-resolver = "2"
-members = ["ffuzzy"]
+resolver = "3"
+members = ["ffuzzy", "pyffuzy"]
 exclude = ["dev/generator/hash-blocksize-debruijn"]
 
 [profile.release]
